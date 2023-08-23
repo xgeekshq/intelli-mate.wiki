@@ -11,7 +11,7 @@ This document highlights the priorities the intelli-mate team has for the produc
 - Basic settings for rooms
 - User invitation for rooms
 
-# Milestone: Information security 🔜
+# Milestone: Information security ✅
 
 ### Features
 
