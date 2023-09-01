@@ -20,6 +20,12 @@ This document highlights the priorities the intelli-mate team has for the produc
 - Roles for users
 - Document ingestion in rooms based on roles
 
+# Milestone: Multi-model 🔜
+
+- Super admin configures llm models to use in the platform
+- Users choose which model to use when creating a room
+- The llm model used is displayed in the chat window
+
 # Milestone: Room topics 🔮
 
 ### Features
